@@ -1,13 +1,14 @@
 import { Laptop, Github, Linkedin } from 'lucide-react';
+//import { Links } from 'react-router-dom';
 
 
 const Hero = () => {
   return (
     <main className="flex lg:mt-20 flex-col lg:flex-row items-center justify-between min-h-[calc(90vh-6rem)]">
       
-        <img className="absolute left-1/2 -translate-x-1/2 lg:left-auto lg:right-0 lg:translate-x-0 top-0 -z-10 opacity-35 " src="/fundo.png" />
+        <img  className="absolute left-1/2 -translate-x-1/2 lg:left-auto lg:right-0 lg:translate-x-0 top-0 -z-10 opacity-35 " src="/fundo.png" />
 
-        <div className="max-w-2xl ml-[5%] z-10 mt-[100%] md:mt-[60%] lg:mt-0">   
+        <div data-aos="fade-right" data-aos-offset="300" data-aos-easing="ease-in-sine" className="max-w-2xl ml-[5%] z-10 mt-[100%] md:mt-[60%] lg:mt-0">   
             <div className='bg-gradient-to-r w-fit from-[#1E3A8A] to-[#2563EB] text-white h-9 px-6 py-3 
             rounded-full font-medium hover:opacity-90 transition-opacity duration-300 flex items-center'> 
                <div className="rounded-full flex items-center whitespace-nowrap px-5">

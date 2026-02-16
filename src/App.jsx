@@ -1,7 +1,18 @@
 import Header from "./Components/Header";
 import Hero from "./Components/Hero";
+import AOS from 'aos';
+import 'aos/dist/aos.css';
+import { useEffect } from "react";
 
 export default function App() {
+
+  useEffect(() => {
+    AOS.init({
+      duration: 1500, // Duração da animação em milissegundos
+      once: true, // Animação ocorre apenas na primeira vez que o elemento entra na viewport
+    })
+  }, [])
+
   return (
     <main>
       {/* Gradient */}
