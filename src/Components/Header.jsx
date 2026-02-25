@@ -68,10 +68,10 @@ const Header = () => {
         
         <div>
             {mostrarBotao && (
-            <button data-aos="fade-left"  className="hidden md:block bg-[#a7a7a7] text-black py-3 px-8 rounded-full border-none
-            font-medium transition-all duration-500 hover:bg-white cursor-pointer z-50">
+            <a data-aos="fade-left" target="_blank" rel="noopener noreferrer" href="/Curriculo_Andre.pdf"  className="hidden md:block bg-[#a7a7a7] text-black py-3 px-8 rounded-full border-none
+      font-medium transition-all duration-500 hover:bg-white cursor-pointer z-50 text-center">
                 Curriculo PDF
-            </button>)}
+            </a>)}
         </div>    
 
 

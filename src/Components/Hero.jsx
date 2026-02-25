@@ -30,13 +30,13 @@ const Hero = () => {
         </p>
 
         <div className='flex gap-4'>
-            <a href='https://github.com/andre14dev' className="bg-gradient-to-r w-fit from-[#1E3A8A] to-[#2563EB] text-white
-             px-6 py-3 rounded-full font-medium flex items-center transition-all duration-300 hover:bg-white hover:text-[#2563EB]">
+            <a href='https://github.com/andre14dev' target="_blank" rel="noopener noreferrer" className="bg-gradient-to-r w-fit from-[#1E3A8A] to-[#2563EB] text-white
+             px-6 py-3 rounded-full font-medium flex items-center transition-all duration-300 hover:shadow-lg hover:scale-105 hover:bg-none hover:bg-white hover:text-[#2563EB]">
                 <Github className="w-5 h-5 mr-2 stroke-current" /> GitHub
             </a>
 
-            <a href='https://www.linkedin.com/in/andreluiz04/' className="bg-gradient-to-r w-fit from-[#1E3A8A] to-[#2563EB] text-white
-             px-6 py-3 rounded-full font-medium flex items-center transition-all duration-300 hover:bg-white hover:text-[#2563EB]">
+            <a href='https://www.linkedin.com/in/andreluiz04/' target="_blank" rel="noopener noreferrer" className="bg-gradient-to-r from-[#1E3A8A] to-[#2563EB] text-white
+             px-6 py-3 rounded-full font-medium flex items-center transition-all duration-300 hover:shadow-lg hover:scale-105 hover:bg-none hover:bg-white hover:text-[#2563EB]">
                 <Linkedin className="w-5 h-5 mr-2 stroke-current" /> LinkedIn
             </a>
 
