@@ -1,27 +1,25 @@
-import { Link } from 'react-router-dom';
+// lista única do menu, usada no computador e no celular
+const secoes = [
+    { nome: 'Prazer André', id: 'sobre' },
+    { nome: 'Conhecimentos', id: 'conhecimentos' },
+    { nome: 'Experiência', id: 'experiencia' },
+    { nome: 'Projetos', id: 'projetos' },
+];
 
-export default function Links() {
-
-    const estiloLG = 'text-base tracking-wide transition-colors hover:text-yellow-500';
-
-    const botoes = [
-        { nome: 'Prazer André', link: '#' },
-        { nome: 'Conhecimentos', link: '#' },
-        { nome: 'Trabalhos', link: '#' },
-        { nome: 'Projetos', link: '#' },
-        { nome: 'Extras', link: '#' },
-    ];
-    
-    return (
-        <div>
-            {botoes.map((botao ) => (
-                <Link key={botao.path} className={estiloBase} to={botao.path}>
-                    {botao.nome}
-                </Link>
-            ))}
-        </div>
-    );
+export default function Links({ animado = false, aoClicar }) {
+    return secoes.map((secao, i) => (
+        <a
+            key={secao.id}
+            href={`#${secao.id}`}
+            onClick={aoClicar}
+            className="text-base tracking-wide transition-colors hover:text-blue-500"
+            {...(animado && {
+                'data-aos': 'fade-down',
+                'data-aos-easing': 'linear',
+                'data-aos-duration': 1000 + i * 500,
+            })}
+        >
+            {secao.nome}
+        </a>
+    ));
 }
-
-
-

@@ -1,5 +1,8 @@
 import Header from "./Components/Header";
 import Hero from "./Components/Hero";
+import Conhecimentos from "./Components/Conhecimentos";
+import Experiencia from "./Components/Experiencia";
+import Projetos from "./Components/Projetos";
 import AOS from 'aos';
 import 'aos/dist/aos.css';
 import { useEffect } from "react";
@@ -25,6 +28,9 @@ export default function App() {
       {/* Header */}
       <Header/>
       <Hero/>
+      <Conhecimentos/>
+      <Experiencia/>
+      <Projetos/>
     
     
     
