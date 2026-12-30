@@ -34,7 +34,7 @@ const Hero = () => {
 
         <p className='text-lg leading-relaxed text-gray-300'>
             Curso Engenharia de Software no Inatel e trabalho com desenvolvimento na DRUID, com foco em back-end
-            em Java e Python. Venho construindo minha base com dedicação e projetos reais.
+            em Java e Python e em arquitetura de software. Venho construindo minha base com dedicação e projetos reais.
         </p>
 
         <div className='flex flex-wrap gap-4 mt-1'>

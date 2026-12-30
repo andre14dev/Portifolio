@@ -3,6 +3,7 @@ import Hero from "./Components/Hero";
 import Conhecimentos from "./Components/Conhecimentos";
 import Experiencia from "./Components/Experiencia";
 import Projetos from "./Components/Projetos";
+import Estatua from "./Components/Estatua";
 import AOS from 'aos';
 import 'aos/dist/aos.css';
 import { useEffect } from "react";
@@ -31,6 +32,7 @@ export default function App() {
       <Conhecimentos/>
       <Experiencia/>
       <Projetos/>
+      <Estatua/>
     
     
     

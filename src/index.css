@@ -13,26 +13,3 @@
     overflow-x-hidden
   }
 }
-
-/* cards de projetos passando; param com o mouse em cima */
-.esteira{
-  overflow: hidden;
-  mask-image: linear-gradient(to right, transparent, black 6%, black 94%, transparent);
-}
-.esteira-trilho{
-  display: flex;
-  width: max-content;
-  animation: passar 50s linear infinite;
-}
-.esteira:hover .esteira-trilho,
-.esteira:focus-within .esteira-trilho{
-  animation-play-state: paused;
-}
-@keyframes passar{
-  to { transform: translateX(-50%); }
-}
-@media (prefers-reduced-motion: reduce){
-  .esteira{ overflow-x: auto; }
-  .esteira-trilho{ animation: none; }
-  .esteira .copia{ display: none; }
-}

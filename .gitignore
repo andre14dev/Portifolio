@@ -22,3 +22,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# modelos 3D originais (pesados); o site usa a versão em public/
+/*.glb

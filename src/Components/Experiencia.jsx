@@ -1,59 +1,54 @@
 import Secao from './Secao';
+import LinhaDoTempo from './LinhaDoTempo';
 
 const experiencias = [
     {
-        cargo: 'Estagiário de Desenvolvimento', empresa: 'DRUID', periodo: 'Mar/2026 – Atual',
+        etiqueta: 'Mar/2026 – Atual', titulo: 'Estagiário de Desenvolvimento', destaque: 'DRUID',
         topicos: [
-            'Implementação de cadastros junto às operadoras',
+            'Implementação de cadastros junto às operadoras, acompanhando o processo',
             'Testes em diferentes ambientes e validação de funcionalidades',
-            'Antes: manutenção de scripts em Java',
-            'Antes: desenvolvimento em Python',
+            'Apoio à equipe na identificação e resolução de dúvidas',
+            'Antes: manutenção de scripts Java 7 em produção para hardwares embarcados de telecom',
+            'Antes: desenvolvimento em Python com orientação a objetos no Portal FTTP',
+            'Testes e gestão de máquinas virtuais, com validação da integridade dos serviços',
+            'Parada e subida de clusters de banco de dados em ordem, respeitando o quórum',
         ],
+        tecnologias: 'Java · Python · Docker · POO · Máquinas virtuais · Banco de dados',
     },
     {
-        cargo: 'Estagiário em Projetos de Telecomunicações', empresa: 'INATEL / Huawei', periodo: 'Ago/2025 – Dez/2025',
+        etiqueta: 'Ago/2025 – Dez/2025', titulo: 'Estagiário em Projetos de Telecomunicações', destaque: 'INATEL / Huawei',
         topicos: [
-            'Validação de projetos',
-            'Alinhamento técnico entre equipes',
-            'Gestão com JIRA e Confluence',
-            'Treinamento de novos estagiários',
+            'Validação de projetos e de requisitos',
+            'Alinhamento técnico entre equipes internas',
+            'Gestão de projetos com JIRA e Confluence',
+            'Condução de treinamentos para novos estagiários',
         ],
+        tecnologias: 'JIRA · Confluence · Redes (Ethernet, SDH/OTN)',
     },
     {
-        cargo: 'Desenvolvedor Jr / Estagiário', empresa: 'DotaDot', periodo: 'Nov/2024 – Jun/2025',
+        etiqueta: 'Nov/2024 – Jun/2025', titulo: 'Desenvolvedor Jr / Estagiário', destaque: 'DotaDot',
         topicos: [
-            'Back-end com Python e MySQL',
+            'Back-end com Python e MySQL para automação de processos internos',
             'Integrações com APIs REST',
-            'Testes funcionais',
-            'Protótipos no Figma',
+            'Testes funcionais e manutenção de sistemas',
+            'Prototipagem de interfaces no Figma',
         ],
+        tecnologias: 'Python · MySQL · APIs REST · Figma',
     },
     {
-        cargo: 'Estagiário em Projetos de Telecomunicações', empresa: 'INATEL / Huawei', periodo: 'Ago/2023 – Nov/2024',
+        etiqueta: 'Ago/2023 – Nov/2024', titulo: 'Estagiário em Projetos de Telecomunicações', destaque: 'INATEL / Huawei',
         topicos: [
-            'Projetos e plantas baixas em AutoCAD para sites 5G',
-            'Documentação técnica',
+            'Elaboração de projetos e plantas baixas em AutoCAD para sites 5G',
+            'Documentação técnica dos projetos',
         ],
+        tecnologias: 'AutoCAD · 5G',
     },
 ];
 
 export default function Experiencia() {
     return (
         <Secao id="experiencia" conceito="Práxis · a teoria posta em ação" titulo="Experiência">
-            <ol className="border-l border-white/10">
-                {experiencias.map((e) => (
-                    <li key={e.periodo} data-aos="fade-up" className="relative pl-8 pb-16 last:pb-0">
-                        <span className="absolute -left-[5px] top-2 h-[9px] w-[9px] rounded-full bg-[#2563EB]" />
-                        <p className="text-sm text-gray-500 mb-2">{e.periodo}</p>
-                        <h3 className="font-semibold text-lg leading-relaxed">{e.cargo} <span className="text-blue-500">· {e.empresa}</span></h3>
-                        <ul className="mt-5 flex flex-col gap-3 list-disc pl-5 marker:text-blue-500 text-gray-400 leading-relaxed">
-                            {e.topicos.map((topico) => (
-                                <li key={topico}>{topico}</li>
-                            ))}
-                        </ul>
-                    </li>
-                ))}
-            </ol>
+            <LinhaDoTempo itens={experiencias} />
         </Secao>
     );
 }
